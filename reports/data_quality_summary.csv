@@ -1,0 +1,7 @@
+Issue,Rows_Affected,Before,After,Fix
+Raw order rows,0,340249,340249,Original dataset preserved
+Duplicate orders,3702,340249,336547,Duplicate order IDs removed
+Test orders,900,336547,335647,Test orders excluded
+UTC timestamps,102224,102224,0,Converted UTC to IST
+City spelling variations,102359,13,4,Standardized city names
+Refund records,10005,10005,10005,Preserved and linked to original orders
