@@ -1,0 +1,62 @@
+/* Main App Background */
+.stApp {
+    background-color: #F7F5FC;
+    color: #25213B;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main Heading */
+h1 {
+    color: #542C91;
+    font-weight: 800;
+}
+
+h2, h3 {
+    color: #493078;
+    font-weight: 700;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #24143D;
+}
+
+[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+/* KPI Cards */
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #E6DDF5;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(60, 35, 100, 0.08);
+}
+
+/* Metric Labels */
+[data-testid="stMetricLabel"] {
+    color: #76658F !important;
+    font-weight: 600;
+}
+
+/* Metric Values */
+[data-testid="stMetricValue"] {
+    color: #542C91 !important;
+    font-weight: 800;
+}
+
+/* Dividers */
+hr {
+    border-color: #DED3EF;
+}
+
+/* Info Boxes */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Select Boxes */
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+}
